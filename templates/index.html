@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+</head>
+<body>
+    <h1>Danh sách công việc</h1>
+    <ul>
+        {% for task in tasks %} <!--In danh sach trong task cua file app.py-->
+            <li>{{ task }}</li> 
+        {% endfor %}
+    </ul>
+</body>
+</html>
